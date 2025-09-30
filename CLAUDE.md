@@ -52,6 +52,7 @@ The project uses `@/*` as an alias for the root directory (configured in `tsconf
 ### Environment Setup
 
 Copy `.env.example` to `.env.local` and populate:
+
 - `POSTGRES_URL` and related Postgres connection strings
 - `AUTH_SECRET` (generate with `openssl rand -base64 32`)
 - `AUTH_URL` (defaults to `http://localhost:3000/api/auth`)
